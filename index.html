@@ -1,0 +1,789 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Yuvan Asath | Data Analyst</title>
+
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>\n
+
+
+<div id="intro-screen">
+    <div class="intro-content">
+        <h1>YUVAN ASATH</h1>
+        <p class="intro-subtitle">DATA ANALYST</p>
+    </div>
+
+    <div class="intro-photo">
+        <img src="assets/images/yuvan.jpg" alt="Yuvan Asath">
+    </div>
+
+    <button class="play-button" onclick="showProfiles()" onclick="showProfiles()">
+        PLAY
+    </button>
+</div>
+
+<div id="profile-screen" style="display:none;">
+
+    <h1 class="profile-logo">YUVAN.</h1>
+
+    <h2>Who's Viewing My Portfolio?</h2>
+
+    <div class="profile-container">
+
+        
+<div class="profile-card" onclick="openPortfolio('recruiter')">
+    <div class="profile-avatar">
+        <img src="assets/images/yuvan.jpg" alt="Yuvan Asath">
+    </div>
+    <h3>Recruiter</h3>
+</div>
+
+<div class="profile-card" onclick="openPortfolio('developer')">
+    <div class="profile-avatar developer-avatar">{"</>"}</div>
+    <h3>Developer</h3>
+</div>
+
+<div class="profile-card" onclick="openPortfolio('visitor')">
+    <div class="profile-avatar visitor-avatar">🌐</div>
+    <h3>Visitor</h3>
+</div>
+
+</div>
+
+<p class="profile-footer">SELECT YOUR EXPERIENCE</p>
+
+</div>
+
+<script>
+function showProfiles() {
+    document.getElementById("intro-screen").style.display = "none";
+    document.getElementById("intro-screen").style.display = "none";
+    document.getElementById("profile-screen").style.display = "flex";
+}
+
+function openPortfolio(profile) {
+    document.getElementById("intro-screen").style.display = "none";
+    document.getElementById("back-profile").style.display = "block";
+
+    document.getElementById("profile-screen").style.display = "none";
+
+    document.querySelector("header").style.display = "flex";
+
+    document.querySelectorAll("section, footer").forEach(function(item) {
+        item.style.display = "block";
+    });
+
+    console.log("Selected profile:", profile);
+}
+
+function backToProfiles() {
+    document.getElementById("intro-screen").style.display = "none";
+    document.getElementById("back-profile").style.display = "none";
+    document.getElementById("profile-screen").style.display = "flex";
+    document.querySelector("header").style.display = "none";
+
+    document.querySelectorAll("section, footer").forEach(function(item) {
+        item.style.display = "none";
+    });
+}
+
+</script>
+
+
+    <!-- Navigation Bar -->
+    
+<button id="back-profile" onclick="backToProfiles()" style="display:none;">
+    ← Back to Profiles
+</button>
+
+<header style="display:none;">
+        <h2>YUVAN.</h2>
+
+        <nav>
+            <a href="#home" onclick="document.getElementById('home').scrollIntoView({behavior:'smooth'}); return false;">Home</a>
+            <a href="#about" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'}); return false;">About</a>
+            <a href="#skills" onclick="document.getElementById('skills').scrollIntoView({behavior:'smooth'}); return false;">Skills</a>
+            <a href="#projects" onclick="document.getElementById('projects').scrollIntoView({behavior:'smooth'}); return false;">Projects</a>
+            <a href="#contact" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'}); return false;">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" style="display:none;">
+        <p>WELCOME TO MY PORTFOLIO</p>
+
+        <div class="main-home-photo">
+            <img src="assets/images/yuvan.jpg" alt="Yuvan Asath">
+        </div>
+        <h1>Hi, I'm Yuvan Asath</h1>
+
+        <h2>Data Analyst</h2>
+
+        <p>
+            Turning Data Into Meaningful Insights.
+        </p>
+
+        <button onclick="goToPage('projects')">
+        EXPLORE MY PROJECTS
+    </button>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" style="display:none;">
+        <h1>Summary</h1>
+        <p>
+    I'm Yuvan Asath, an aspiring Data Analyst with a B.E. in Mechanical Engineering.
+    I enjoy working with data and turning raw information into meaningful insights.
+    I have hands-on project experience using Python, SQL, Power BI and Excel.
+    My work includes data cleaning, exploratory data analysis, dashboard creation
+    and machine learning projects. I'm eager to learn, solve real-world problems
+    and grow as a Data Analyst.
+</p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" style="display:none;">
+        <h1>Skills</h1>
+        
+<div class="skill-category">
+    <h3>Programming & Data Analysis</h3>
+    <p>Python | Pandas | NumPy | Data Cleaning | EDA</p>
+
+    <h3>Database</h3>
+    <p>MySQL | SQLite | SQL Queries | GROUP BY</p>
+
+    <h3>Business Intelligence</h3>
+    <p>Power BI | DAX | Excel | KPI Analysis | Dashboards</p>
+
+    <h3>Visualization & Tools</h3>
+    <p>Plotly | Streamlit | Git | GitHub | Google Colab</p>
+
+    <h3>Machine Learning</h3>
+    <p>Scikit-learn | TensorFlow | PyTorch | Keras</p>
+</div>
+
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" style="display:none;">
+        <h1>Projects</h1>
+        
+<div class="project-list">
+
+    <div class="project-card">
+        <h3>01. NIH Chest X-ray14 Disease Classification</h3>
+        <p>Multi-label chest disease classification using CNN models such as ResNet-18, VGG-19 and Custom CNN.</p>
+        <p><strong>Tools:</strong> Python | PyTorch | CNN | Deep Learning</p>
+    </div>
+
+    <div class="project-card">
+        <h3>02. Luxury Housing Sales Analysis</h3>
+        <p>Analyzed 100K+ real estate records using data cleaning, SQL queries and Power BI dashboards.</p>
+        <p><strong>Tools:</strong> Python | Pandas | NumPy | MySQL | Power BI</p>
+    </div>
+
+    <div class="project-card">
+        <h3>03. PhonePe Pulse Analytics</h3>
+        <p>Built an ETL pipeline using PhonePe Pulse data and created an interactive dashboard.</p>
+        <p><strong>Tools:</strong> Python | SQLite | Streamlit | Plotly</p>
+    </div>
+
+    <div class="project-card">
+        <h3>04. Amazon Music Customer Segmentation</h3>
+        <p>Explored customer music data and identified behavior-based customer segments.</p>
+        <p><strong>Tools:</strong> Python | Data Analysis | Visualization</p>
+    </div>
+
+    <div class="project-card">
+        <h3>05. YouTube Ad Revenue Prediction</h3>
+        <p>Predicted advertising revenue using regression models including Linear Regression and Random Forest.</p>
+        <p><strong>Tools:</strong> Python | Machine Learning | Streamlit</p>
+    </div>
+
+    <div class="project-card">
+        <h3>06. Comment Toxicity Detection</h3>
+        <p>Built a multi-label text classification model to detect toxic comments using LSTM.</p>
+        <p><strong>Tools:</strong> Python | NLP | LSTM | Streamlit</p>
+    </div>
+
+</div>
+
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" style="display:none;">
+        <h1>Let's Connect</h1>
+        
+<div class="contact-details">
+    <p><strong>Email:</strong> yuvanasaths0@gmail.com</p>
+
+    <p><strong>Location:</strong> Salem, Tamil Nadu, India</p>
+
+    <p><strong>LinkedIn:</strong>
+        <a href="https://linkedin.com/in/yuvan-asath-srinivasan"
+           target="_blank">View LinkedIn Profile</a>
+    </p>
+
+    <p><strong>GitHub:</strong>
+        <a href="https://github.com/yuvanasaths0-png"
+           target="_blank">View GitHub Projects</a>
+    </p>
+</div>
+
+    </section>
+
+    <footer style="display:none;">
+        <p>© 2026 Yuvan Asath. All Rights Reserved.</p>
+    </footer>
+
+
+<script id="final-portfolio-navigation">
+
+function showProfiles() {
+    const intro = document.getElementById("intro-screen");
+    const profiles = document.getElementById("profile-screen");
+
+    intro.classList.add("intro-exit");
+
+    setTimeout(function() {
+        intro.style.display = "none";
+        profiles.style.display = "flex";
+        profiles.style.animation = "profileFade .9s ease both";
+    }, 800);
+}
+
+function openPortfolio(profile) {
+    document.getElementById("intro-screen").style.display = "none";
+    document.getElementById("profile-screen").style.display = "none";
+
+    document.getElementById("back-profile").style.display = "block";
+    document.querySelector("header").style.display = "flex";
+
+    document.querySelectorAll("section, footer").forEach(function(item) {
+        item.style.display = "block";
+        item.classList.remove("visible");
+    });
+
+    window.scrollTo({top: 0, behavior: "instant"});
+    setupPortfolioReveal();
+
+    console.log("Selected profile:", profile);
+}
+
+function backToProfiles() {
+    document.getElementById("back-profile").style.display = "none";
+    document.getElementById("profile-screen").style.display = "flex";
+    document.querySelector("header").style.display = "none";
+
+    document.querySelectorAll("section, footer").forEach(function(item) {
+        item.style.display = "none";
+    });
+
+    window.scrollTo({top: 0, behavior: "smooth"});
+}
+
+function setupPortfolioReveal() {
+    const sections = document.querySelectorAll("section");
+
+    if (!("IntersectionObserver" in window)) {
+        sections.forEach(function(section) {
+            section.classList.add("visible");
+        });
+        return;
+    }
+
+    const observer = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("visible");
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.12 });
+
+    sections.forEach(function(section) {
+        observer.observe(section);
+    });
+}
+
+</script>
+
+
+<script id="full-portfolio-motion">
+
+function setupPortfolioReveal() {
+    const sections = document.querySelectorAll("section");
+    const cards = document.querySelectorAll(
+        ".project-card, .skill-category, .contact-details"
+    );
+
+    if (!("IntersectionObserver" in window)) {
+        sections.forEach(el => el.classList.add("visible"));
+        cards.forEach(el => el.classList.add("visible"));
+        return;
+    }
+
+    const observer = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("visible");
+                observer.unobserve(entry.target);
+            }
+        });
+    }, {
+        threshold: 0.12
+    });
+
+    sections.forEach(function(section) {
+        section.classList.add("cinematic-reveal");
+        observer.observe(section);
+    });
+
+    cards.forEach(function(card, index) {
+        card.classList.add("cinematic-item");
+        card.style.transitionDelay = (index % 6) * 0.12 + "s";
+        observer.observe(card);
+    });
+}
+
+</script>
+
+
+
+
+
+<script id="full-cinematic-portfolio-script">
+
+function showProfiles() {
+    const intro = document.getElementById("intro-screen");
+    const profiles = document.getElementById("profile-screen");
+
+    if (intro) intro.style.display = "none";
+
+    if (profiles) {
+        profiles.style.display = "flex";
+        window.scrollTo({top: 0, behavior: "smooth"});
+    }
+}
+
+function openPortfolio(profile) {
+    const intro = document.getElementById("intro-screen");
+    const profiles = document.getElementById("profile-screen");
+    const header = document.querySelector("header");
+    const back = document.getElementById("back-profile");
+
+    if (intro) intro.style.display = "none";
+    if (profiles) profiles.style.display = "none";
+    if (header) header.style.display = "flex";
+    if (back) back.style.display = "block";
+
+    document.querySelectorAll("section, footer").forEach(function(el) {
+        el.style.display = "block";
+    });
+
+    window.scrollTo({top: 0, behavior: "smooth"});
+
+    setTimeout(setupCinematicReveal, 300);
+}
+
+function backToProfiles() {
+    const profiles = document.getElementById("profile-screen");
+    const header = document.querySelector("header");
+    const back = document.getElementById("back-profile");
+
+    document.querySelectorAll("section, footer").forEach(function(el) {
+        el.style.display = "none";
+        el.classList.remove("is-visible");
+    });
+
+    if (header) header.style.display = "none";
+    if (back) back.style.display = "none";
+
+    if (profiles) profiles.style.display = "flex";
+
+    window.scrollTo({top: 0, behavior: "smooth"});
+}
+
+function setupCinematicReveal() {
+    const sections = document.querySelectorAll("section");
+    const items = document.querySelectorAll(
+        ".project-card, .skill-category, .contact-details"
+    );
+
+    sections.forEach(el => el.classList.add("cinematic-reveal"));
+    items.forEach(el => el.classList.add("cinematic-item"));
+
+    if (!("IntersectionObserver" in window)) {
+        sections.forEach(el => el.classList.add("is-visible"));
+        items.forEach(el => el.classList.add("is-visible"));
+        return;
+    }
+
+    const observer = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("is-visible");
+                observer.unobserve(entry.target);
+            }
+        });
+    }, {
+        threshold: 0.12,
+        rootMargin: "0px 0px -40px 0px"
+    });
+
+    sections.forEach(el => observer.observe(el));
+    items.forEach(el => observer.observe(el));
+}
+
+document.addEventListener("DOMContentLoaded", function() {
+    document.querySelectorAll('header a[href^="#"]').forEach(function(link) {
+        link.addEventListener("click", function(event) {
+            const target = document.querySelector(this.getAttribute("href"));
+
+            if (target) {
+                event.preventDefault();
+                target.scrollIntoView({
+                    behavior: "smooth",
+                    block: "start"
+                });
+            }
+        });
+    });
+});
+
+</script>
+
+
+<script id="play-navigation-fix">
+function showProfiles() {
+    const intro = document.getElementById("intro-screen");
+    const profiles = document.getElementById("profile-screen");
+
+    if (intro) {
+        intro.style.display = "none";
+    }
+
+    if (profiles) {
+        profiles.style.display = "flex";
+        profiles.style.opacity = "1";
+        profiles.style.visibility = "visible";
+    }
+
+    window.scrollTo({top: 0, behavior: "smooth"});
+}
+</script>
+
+
+<script id="yuvan-page-navigation">
+(function () {
+    const pageIds = ["home", "about", "skills", "projects", "contact"];
+    let currentPage = "home";
+    let busy = false;
+
+    function getPage(id) {
+        return document.getElementById(id);
+    }
+
+    function transitionTo(id) {
+        if (!pageIds.includes(id) || busy) return;
+
+        const next = getPage(id);
+        if (!next) return;
+
+        busy = true;
+
+        const overlay = document.getElementById("page-transition");
+        overlay.classList.add("transition-out");
+
+        setTimeout(() => {
+            pageIds.forEach(pageId => {
+                const page = getPage(pageId);
+                if (!page) return;
+
+                page.style.display = pageId === id ? "flex" : "none";
+                page.classList.remove("page-enter");
+            });
+
+            currentPage = id;
+            window.scrollTo(0, 0);
+
+            next.classList.add("page-enter");
+            overlay.classList.remove("transition-out");
+            overlay.classList.add("transition-in");
+
+            setTimeout(() => {
+                overlay.classList.remove("transition-in");
+                busy = false;
+            }, 1100);
+        }, 700);
+    }
+
+    window.showProfiles = function () {
+        const intro = getPage("intro-screen");
+        const profiles = getPage("profile-screen");
+        if (!intro || !profiles) return;
+
+        intro.classList.add("screen-exit");
+
+        setTimeout(() => {
+            intro.style.display = "none";
+            profiles.style.display = "flex";
+            profiles.classList.remove("screen-exit");
+            profiles.classList.add("screen-enter");
+            window.scrollTo(0, 0);
+        }, 900);
+    };
+
+    window.openPortfolio = function (profile) {
+        const intro = getPage("intro-screen");
+        const profiles = getPage("profile-screen");
+        const header = document.querySelector("header");
+        const back = getPage("back-profile");
+
+        if (intro) intro.style.display = "none";
+        if (profiles) profiles.style.display = "none";
+        if (header) header.style.display = "flex";
+        if (back) back.style.display = "block";
+
+        document.body.classList.toggle("visitor-mode", profile === "visitor");
+
+        pageIds.forEach(id => {
+            const page = getPage(id);
+            if (page) page.style.display = id === "home" ? "flex" : "none";
+        });
+
+        currentPage = "home";
+        getPage("home").classList.add("page-enter");
+        window.scrollTo(0, 0);
+    };
+
+    window.backToProfiles = function () {
+        const profiles = getPage("profile-screen");
+        const header = document.querySelector("header");
+        const back = getPage("back-profile");
+
+        pageIds.forEach(id => {
+            const page = getPage(id);
+            if (page) page.style.display = "none";
+        });
+
+        if (header) header.style.display = "none";
+        if (back) back.style.display = "none";
+        if (profiles) {
+            profiles.style.display = "flex";
+            profiles.classList.add("screen-enter");
+        }
+
+        document.body.classList.remove("visitor-mode");
+        window.scrollTo(0, 0);
+    };
+
+    window.goToPage = transitionTo;
+
+    document.addEventListener("DOMContentLoaded", () => {
+        // Add the cinematic transition layer
+        if (!getPage("page-transition")) {
+            const layer = document.createElement("div");
+            layer.id = "page-transition";
+            document.body.appendChild(layer);
+        }
+
+        // Make each navigation item open its own page
+        document.querySelectorAll("header nav a").forEach(link => {
+            const label = link.textContent.trim().toLowerCase();
+            link.addEventListener("click", event => {
+                event.preventDefault();
+                transitionTo(label);
+            });
+        });
+
+        // Home page project button
+        document.querySelectorAll("#home button").forEach(button => {
+            button.addEventListener("click", event => {
+                event.preventDefault();
+                transitionTo("projects");
+            });
+        });
+
+        // Start with only the intro screen visible
+        pageIds.forEach(id => {
+            const page = getPage(id);
+            if (page) page.style.display = "none";
+        });
+
+        // Keep external links from navigating away.
+        // Click feedback still works on them.
+        document.querySelectorAll('a[target="_blank"]').forEach(link => {
+            link.addEventListener("click", event => event.preventDefault());
+        });
+    });
+
+    // Click anywhere: local slow ripple effect
+    document.addEventListener("pointerdown", event => {
+        const ripple = document.createElement("span");
+        ripple.className = "cinematic-ripple";
+        ripple.style.left = event.clientX + "px";
+        ripple.style.top = event.clientY + "px";
+        document.body.appendChild(ripple);
+        setTimeout(() => ripple.remove(), 1500);
+    });
+})();
+</script>
+
+
+<!-- YUVAN_THEME_PATCH_V1 -->
+<style id="yuvan-premium-theme">
+
+#resume-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 3000;
+  display: grid;
+  place-items: center;
+  padding: 3vh 3vw;
+  background: rgba(12,8,15,.86);
+  backdrop-filter: blur(15px);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity .35s ease, visibility .35s ease;
+}
+
+#resume-modal.open {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.resume-window {
+  width: min(1050px, 95vw);
+  height: min(88vh, 920px);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid rgba(229,9,20,.62);
+  border-radius: 18px;
+  background: #141015;
+  box-shadow: 0 28px 90px rgba(0,0,0,.6),
+              0 0 35px rgba(229,9,20,.14);
+  transform: translateY(35px) scale(.96);
+  transition: transform .4s cubic-bezier(.2,.8,.2,1);
+}
+
+#resume-modal.open .resume-window {
+  transform: translateY(0) scale(1);
+}
+
+.resume-modal-head {
+  min-height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 17px;
+  color: #fff;
+  border-bottom: 1px solid rgba(229,9,20,.3);
+}
+
+.resume-modal-head strong { color: #e50914; }
+
+#close-resume {
+  border: 1px solid rgba(229,9,20,.5);
+  background: rgba(229,9,20,.1);
+  color: #fff;
+  border-radius: 9px;
+  padding: 8px 13px;
+  cursor: pointer;
+}
+
+#resume-frame {
+  flex: 1;
+  width: 100%;
+  border: 0;
+  background: #fff;
+}
+
+.resume-fallback {
+  padding: 9px;
+  color: #e50914;
+  text-align: center;
+  font-size: 12px;
+}
+
+.resume-fallback a {
+  color: #fff;
+  text-decoration: underline;
+}
+</style>
+
+<script id="yuvan-premium-behaviour">
+(function () {
+  if (window.yuvanPremiumPatchLoaded) return;
+  window.yuvanPremiumPatchLoaded = true;
+
+  // Create resume preview modal element
+  const modal = document.createElement('div');
+  modal.id = 'resume-modal';
+  modal.setAttribute('aria-hidden', 'true');
+  modal.innerHTML = `
+    <div class="resume-window" role="dialog" aria-modal="true"
+         aria-label="Yuvan Asath Resume">
+      <div class="resume-modal-head">
+        <strong>YUVAN ASATH · RESUME</strong>
+        <button id="close-resume" type="button">CLOSE ✕</button>
+      </div>
+      <iframe id="resume-frame" src="resume.pdf#toolbar=1&view=FitH"
+              title="Yuvan Asath original resume"></iframe>
+      <div class="resume-fallback">
+        PDF not showing? <a href="resume.pdf" target="_blank"
+        rel="noopener">Open resume in a new tab</a>
+      </div>
+    </div>`;
+  document.body.appendChild(modal);
+
+  function openResume() {
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeResume() {
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+  }
+
+  window.openYuvanResume = openResume;
+
+  const closeBtn = document.getElementById('close-resume');
+  if (closeBtn) closeBtn.addEventListener('click', closeResume);
+
+  modal.addEventListener('click', function (event) {
+    if (event.target === modal) closeResume();
+  });
+
+  document.addEventListener('keydown', function (event) {
+    if (event.key === 'Escape') closeResume();
+  });
+
+  // Connect trigger to explore/resume buttons in the document
+  window.addEventListener('DOMContentLoaded', () => {
+      const btns = document.querySelectorAll('button');
+      btns.forEach(btn => {
+          if (btn.textContent.includes('RESUME') || btn.textContent.includes('Resume')) {
+              btn.onclick = (e) => { e.preventDefault(); openResume(); };
+          }
+      });
+  });
+})();
+</script>
+
+</body>
+</html>
